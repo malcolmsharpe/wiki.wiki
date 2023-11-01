@@ -6,6 +6,13 @@ An example Double Rotate state, simulated in LifeViewer.
 
 Proposed by commenter "Unknown" in a [blog comment](http://dmishin.blogspot.com/2013/11/the-single-rotation-rule-remarkably.html), based on the Single Rotate rule by dmishin.
 
+# Dynamics
+
+Apply Margolus neighborhoods with the rule:
+
+* If a neighborhood contains exactly one live cell, rotate it 90 degrees clockwise.
+* If a neighborhood contains exactly one dead cell, rotate it 90 degrees counterclockwise.
+
 # Simulators
 
 * [dmishin](http://dmishin.github.io/js-revca/). Rule is included as "Double Rotate". Rule code: `0,2,8,3,1,5,6,13,4,9,10,7,12,14,11,15`.
