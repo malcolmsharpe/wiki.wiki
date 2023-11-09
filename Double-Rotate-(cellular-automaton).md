@@ -27,12 +27,12 @@ Apply Margolus neighborhoods with the rule:
 
 ## Symmetries
 
-* Symmetric under simultaneous mirroring and complementing (toggling liveness of cells). Thus an all-1s region displays anti-spaceships that  are mirrors of spaceships.
+* Symmetric under simultaneous mirroring about gridlines and complementing (toggling liveness of cells). Thus an all-1s region displays anti-spaceships that  are mirrors of spaceships.
 * Symmetric under translations by even offsets in time or space.
 * Symmetric under exactly two of:
     * translation by odd offset in time
     * translation by odd offsets in both spatial axes
-    * time reversal
+    * simultaneous time reversal and mirroring about gridlines
 * Symmetric under 90 degree rotations about the middle points and corners of neighborhoods.
 
 These are a little different from Critters, most notably the lack of mirror symmetry.
